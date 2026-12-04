@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "headline": {
-    "title": "In James Chapter 3",
-    "reference": "Assistant Pastor Jim Eckmann"
+    "title": "\"A Man Named Matthew.\"",
+    "reference": "Matthew 9:9-13"
   },
-  "theme": "In James Chapter 3 — Assistant Pastor Jim Eckmann",
+  "theme": "\"A Man Named Matthew.\" — Matthew 9:9-13",
   "headerImage": "",
   "welcomeMessage": "Welcome to Calvary Chapel Antelope Valley! We are glad you are here. Whether you are joining us in person or online, may God bless you today.",
   "service": {
@@ -47,23 +47,13 @@
   ],
   "announcements": [
     {
-      "title": "No Men's and Women's Study This Week ",
-      "body": "Our Men’s and Women’s Bible Study will be on break this week due to Thanksgiving. We will resume studies Tuesday December 5th at 6:30 PM.",
+      "title": "Men's and Women's Bible Study This Week",
+      "body": "Our Men’s and Women’s Bible Study will resume this Tuesday December 1st at 6:30 PM.",
       "ctas": []
     },
     {
-      "title": "No Senior Study ",
-      "body": "The Senior Bible study will be on break this week due to Thanksgiving. \nStudy will resume Thursday December 3rd at 10 AM.\n",
-      "ctas": []
-    },
-    {
-      "title": "Operation Christmas Child",
-      "body": "It’s National Collection Week and CCAV is an Operation Christmas Child drop-off location for the Antelope Valley so come drop off your filled shoeboxes this week no later than next Sunday November 22nd.\n",
-      "ctas": []
-    },
-    {
-      "title": "Young Adults Friendsgiving ",
-      "body": "Young Adults! Come join us Monday November 23rd at 6PM for fellowship, food, worship, and time in the Word at our friendsgiving event. This is a potluck event so please bring your favorite thanksgiving dish to share, Sign up in the foyer for the address",
+      "title": "Senior Study ",
+      "body": "The Senior Bible study will resume this Thursday December 3rd at 10 AM.\n",
       "ctas": []
     },
     {
@@ -79,6 +69,11 @@
     {
       "title": "Baptism",
       "body": "Come join us December 6th after second service for food, fellowship, and to celebrate with those publicly declaring their faith in Jesus through baptism. Please sign up in the foyer if you want to be baptized.\n",
+      "ctas": []
+    },
+    {
+      "title": "Operation Christmas Child (OCC) Processing Center ",
+      "body": "Come serve at the OCC Processing Center in Fullerton, CA, preparing gospel opportunities (shoeboxes) to be shipped around the world.  Leaving from the church at 3:00 PM on Friday, Dec 11, our team will serve a 4-hr shift from 6-10 PM, returning to the church about midnight.  Must be 13 years of age or older.  Sign up in the foyer.",
       "ctas": []
     },
     {
