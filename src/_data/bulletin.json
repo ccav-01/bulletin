@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-13",
   "headline": {
-    "title": "\"A Man Named Matthew.\"",
-    "reference": "Matthew 9:9-13"
+    "title": "\"Highly Favored.\" ",
+    "reference": "Luke 1:26-38"
   },
   "headerImage": "",
   "welcomeMessage": "Welcome to Calvary Chapel Antelope Valley! We are glad you are here. Whether you are joining us in person or online, may God bless you today.",
@@ -55,13 +55,18 @@
       "ctas": []
     },
     {
-      "title": "Operation Christmas Child (OCC) Processing Center ",
-      "body": "Come serve at the OCC Processing Center in Fullerton, CA, preparing gospel opportunities (shoeboxes) to be shipped around the world.  Leaving from the church at 3:00 PM on Friday, Dec 11, our team will serve a 4-hr shift from 6-10 PM, returning to the church about midnight.  Must be 13 years of age or older.  Sign up in the foyer.",
+      "title": "Senior Study ",
+      "body": "The Senior's Bible study will be on break for the holidays. \n",
       "ctas": []
     },
     {
-      "title": "Senior Study ",
-      "body": "The Senior Bible study will resume this Thursday December 3rd at 10 AM.\n",
+      "title": "Office Closed For Christmas And New Years ",
+      "body": "Due to celebrating Christmas and the New Year the church office will be closed the following days: December 24th and 25th and December 31st and January 1st .",
+      "ctas": []
+    },
+    {
+      "title": "Christmas Eve Eve Service ",
+      "body": "Come and join us for a time of celebrating Jesus at our Christmas Eve eve candle light service on Wednesday December 23rd at 6:30 PM. We will have hot chocolate, cookies, and pie following the service as an extra little blessing. The children will be in the sanctuary this evening (no child care provided). Bring your family and friends for this special evening as we look at the birth of our Savior! We look forward to seeing you there!",
       "ctas": []
     }
   ],
@@ -100,7 +105,7 @@
       "ctas": []
     },
     {
-      "title": "Thanksgiving Prayer and Worship Service ",
+      "title": "Wednesday Evening Service Through Matthew ",
       "day": "Wednesday",
       "time": "6:30 PM ",
       "location": "",
@@ -127,5 +132,5 @@
     "instagram": "",
     "youtube": "https://www.youtube.com/@CalvaryChapelAntelopeVal-cw6qu/"
   },
-  "theme": "\"A Man Named Matthew.\" — Matthew 9:9-13"
+  "theme": "\"Highly Favored.\" — Luke 1:26-38"
 }
