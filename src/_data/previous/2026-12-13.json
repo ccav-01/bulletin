@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-13",
+  "headline": {
+    "title": "\"Highly Favored.\"",
+    "reference": "Luke 1:26-38"
+  },
+  "headerImage": "",
+  "welcomeMessage": "Welcome to Calvary Chapel Antelope Valley! We are glad you are here. Whether you are joining us in person or online, may God bless you today.",
+  "service": {
+    "times": [
+      {
+        "day": "Sunday",
+        "time": "8:30 AM"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30 AM"
+      },
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM"
+      }
+    ],
+    "pastor": "Pastor Josh Hueser",
+    "location": "Calvary Chapel Antelope Valley",
+    "address": "1661 W Lancaster Blvd, Lancaster, CA 93535",
+    "livestream": "https://www.youtube.com/@CalvaryChapelAntelopeVal-cw6qu/streams"
+  },
+  "scripture": {
+    "verse": "",
+    "reference": "",
+    "sermonTitle": "",
+    "sermonSeries": "\"Poor in Spirit.\" - Matthew 5 "
+  },
+  "scriptureEnabled": false,
+  "announcementsEnabled": true,
+  "savetheDatesEnabled": true,
+  "thisWeekEnabled": true,
+  "sectionOrder": [
+    "announcements",
+    "savetheDates",
+    "service",
+    "thisWeek",
+    "scripture"
+  ],
+  "announcements": [
+    {
+      "title": "Men's and Women's Bible Study is on Break",
+      "body": "Our Men’s and Women’s Bible Study will be on break for the holidays.",
+      "ctas": []
+    },
+    {
+      "title": "Senior Study ",
+      "body": "The Senior's Bible study will be on break for the holidays. \n",
+      "ctas": []
+    },
+    {
+      "title": "Office Closed For Christmas And New Years ",
+      "body": "Due to celebrating Christmas and the New Year the church office will be closed the following days: December 24th and 25th and December 31st and January 1st .",
+      "ctas": []
+    },
+    {
+      "title": "Christmas Eve Eve Service ",
+      "body": "Come and join us for a time of celebrating Jesus at our Christmas Eve eve candle light service on Wednesday December 23rd at 6:30 PM. We will have hot chocolate, cookies, and pie following the service as an extra little blessing. The children will be in the sanctuary this evening (no child care provided). Bring your family and friends for this special evening as we look at the birth of our Savior! We look forward to seeing you there!",
+      "ctas": []
+    }
+  ],
+  "savetheDates": [],
+  "thisWeek": [
+    {
+      "title": "Praise & Prayer",
+      "day": "Sunday",
+      "time": "7:30 AM",
+      "location": "Westminster Room",
+      "description": "",
+      "ctas": []
+    },
+    {
+      "title": "1st Service",
+      "day": "Sunday",
+      "time": "8:30 AM",
+      "location": "",
+      "description": "",
+      "ctas": []
+    },
+    {
+      "title": "2nd Service",
+      "day": "Sunday",
+      "time": "10:30 AM",
+      "location": "",
+      "description": "",
+      "ctas": []
+    },
+    {
+      "title": "Praise and Prayer ",
+      "day": "Wednesday",
+      "time": "5:30 PM ",
+      "location": "Westminister Room ",
+      "description": "",
+      "ctas": []
+    },
+    {
+      "title": "Wednesday Evening Service Through Matthew ",
+      "day": "Wednesday",
+      "time": "6:30 PM ",
+      "location": "",
+      "description": "",
+      "ctas": []
+    }
+  ],
+  "backToWebsiteEnabled": true,
+  "appearance": {
+    "logoDesktop": 38,
+    "logoMobile": 32,
+    "badgeDesktop": 100,
+    "badgeMobile": 80
+  },
+  "giving": {
+    "url": "https://www.calvarychapelav.org/giving/",
+    "text": "Give Online"
+  },
+  "contact": {
+    "phone": "(661) 942-0404",
+    "email": "ccav@calvarychapelav.org",
+    "website": "https://calvarychapelav.org",
+    "facebook": "",
+    "instagram": "",
+    "youtube": "https://www.youtube.com/@CalvaryChapelAntelopeVal-cw6qu/"
+  },
+  "theme": "\"Highly Favored.\" — Luke 1:26-38"
+}
