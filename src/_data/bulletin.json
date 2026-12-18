@@ -1,10 +1,9 @@
 {
   "date": "2026-12-20",
   "headline": {
-    "title": "\"Highly Favored.\"",
-    "reference": "Luke 1:26-38"
+    "title": "\"His Arrival.\"",
+    "reference": "Luke 2:1-7"
   },
-  "theme": "\"Highly Favored.\" — Luke 1:26-38",
   "headerImage": "",
   "welcomeMessage": "Welcome to Calvary Chapel Antelope Valley! We are glad you are here. Whether you are joining us in person or online, may God bless you today.",
   "service": {
@@ -31,8 +30,7 @@
     "verse": "",
     "reference": "",
     "sermonTitle": "",
-    "sermonSeries": "\"Poor in Spirit.\" - Matthew 5 ",
-    "imageUrl": ""
+    "sermonSeries": "\"Poor in Spirit.\" - Matthew 5 "
   },
   "scriptureEnabled": false,
   "announcementsEnabled": true,
@@ -58,7 +56,7 @@
     },
     {
       "title": "Office Closed For Christmas And New Years ",
-      "body": "Due to celebrating Christmas and the New Year the church office will be closed the following days: December 24th and 25th and December 31st and January 1st .",
+      "body": "Due to celebrating Christmas and the New Year the church office will be closed December 24th - 25th and December 29th -January 1st . We will not be having service Wednesday the 30th .",
       "ctas": []
     },
     {
@@ -102,7 +100,7 @@
       "ctas": []
     },
     {
-      "title": "Wednesday Evening Service Through Matthew ",
+      "title": "Christmas Eve Eve Candlelight Service ",
       "day": "Wednesday",
       "time": "6:30 PM ",
       "location": "",
@@ -128,5 +126,6 @@
     "facebook": "",
     "instagram": "",
     "youtube": "https://www.youtube.com/@CalvaryChapelAntelopeVal-cw6qu/"
-  }
+  },
+  "theme": "\"His Arrival.\" — Luke 2:1-7"
 }
